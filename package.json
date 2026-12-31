@@ -1,0 +1,45 @@
+{
+  "name": "cursor",
+  "author": "Alex Kazaiev",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app",
+    "watchface"
+  ],
+  "private": true,
+  "dependencies": {
+    "pebble-clay": "^1.0.4"
+  },
+  "pebble": {
+    "displayName": "cursor_",
+    "uuid": "1a2fc8bb-d094-4edc-9b95-ba1ffbd6afbd",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "DIGIT_COLOR",
+      "TIME_FORMAT_12H"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_MONO_BOLD_54",
+          "file": "fonts/JetBrainsMonoNerdFontMono-Bold.ttf",
+          "characterRegex": "[0-9:_]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_MONO_LIGHT_24",
+          "file": "fonts/JetBrainsMonoNerdFontMono-Light.ttf",
+          "characterRegex": "[a-z 0-9%]"
+        }
+      ]
+    }
+  }
+}

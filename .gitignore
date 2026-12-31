@@ -1,0 +1,7 @@
+build/
+*.pbw
+pebble_screenshot_*.png
+node_modules/
+.pebble-cache/
+.waf-*
+.lock-waf_*
